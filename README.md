@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"People are of two types, they are either your brothers in faith or your equals in humanity." — Ali ibn Abi Talib (R.A)**
+> **"You Cannot Escape The Responsibility Of Tomorrow By Evading It Today." — Abraham Lincoln**
 <!--QUOTE_END-->
 
 ---
