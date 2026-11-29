@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"If You Like Your Brother And He'S Prospering, You'Ll Be Pleased For Him." — Hamad Bin Isa Al Khalifa**
+> **"Teaching is a very noble profession that shapes the character, caliber, and future of an individual. If the people remember me as a good teacher, that will be the biggest honour for me." — Abdul Kalam**
 <!--QUOTE_END-->
 
 ---
