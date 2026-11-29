@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Does Wisdom Perhaps Appear On The Earth As A Raven Which Is Inspired By The Smell Of Carrion?" — Friedrich Nietzsche**
+> **"If You Like Your Brother And He'S Prospering, You'Ll Be Pleased For Him." — Hamad Bin Isa Al Khalifa**
 <!--QUOTE_END-->
 
 ---
