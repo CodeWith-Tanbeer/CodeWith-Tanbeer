@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"You Cannot Escape The Responsibility Of Tomorrow By Evading It Today." — Abraham Lincoln**
+> **"Does Wisdom Perhaps Appear On The Earth As A Raven Which Is Inspired By The Smell Of Carrion?" — Friedrich Nietzsche**
 <!--QUOTE_END-->
 
 ---
