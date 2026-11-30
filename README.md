@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"No Legacy Is So Rich As Honesty." — William Shakespeare**
+> **"Your Successes And Happiness Are Forgiven You Only If You Generously Consent To Share Them." — Albert Camus**
 <!--QUOTE_END-->
 
 ---
