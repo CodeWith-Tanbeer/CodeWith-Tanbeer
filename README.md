@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Your Successes And Happiness Are Forgiven You Only If You Generously Consent To Share Them." — Albert Camus**
+> **"I'm a fighter. I believe in the eye-for-an-eye business. I'm no cheek turner. I got no respect for a man who won't hit back. You kill my dog, you better hide your cat." — Muhammad Ali**
 <!--QUOTE_END-->
 
 ---
