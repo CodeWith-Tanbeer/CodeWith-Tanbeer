@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"I say get an education. Become an electrician, a mechanic, a doctor, a lawyer, anything but a fighter. In this trade, it's the managers that make the money and last the longest." — Muhammad Ali**
+> **"It Is Not Best That We Should All Think Alike; It Is A Difference Of Opinion That Makes Horse Races." — Mark Twain**
 <!--QUOTE_END-->
 
 ---
