@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"It Is Not Best That We Should All Think Alike; It Is A Difference Of Opinion That Makes Horse Races." — Mark Twain**
+> **"To Give Thanks In Solitude Is Enough. Thanksgiving Has Wings And Goes Where It Must Go. Your Prayer Knows Much More About It Than You Do." — Victor Hugo**
 <!--QUOTE_END-->
 
 ---
