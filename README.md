@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"To Give Thanks In Solitude Is Enough. Thanksgiving Has Wings And Goes Where It Must Go. Your Prayer Knows Much More About It Than You Do." — Victor Hugo**
+> **"Coming Together Is A Beginning; Keeping Together Is Progress; Working Together Is Success." — Henry Ford**
 <!--QUOTE_END-->
 
 ---
