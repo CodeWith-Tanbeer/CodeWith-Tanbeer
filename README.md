@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Coming Together Is A Beginning; Keeping Together Is Progress; Working Together Is Success." — Henry Ford**
+> **"I Want You To Be Concerned About Your Next Door Neighbor. Do You Know Your Next Door Neighbor?" — Mother Teresa**
 <!--QUOTE_END-->
 
 ---
