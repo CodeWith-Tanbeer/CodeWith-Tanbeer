@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"I Want You To Be Concerned About Your Next Door Neighbor. Do You Know Your Next Door Neighbor?" — Mother Teresa**
+> **"A man is hid under his tongue." — Ali ibn Abi Talib (R.A)**
 <!--QUOTE_END-->
 
 ---
