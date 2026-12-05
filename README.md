@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"A man is hid under his tongue." — Ali ibn Abi Talib (R.A)**
+> **"That'S The Real Trouble With The World, Too Many People Grow Up" — Walt Disney**
 <!--QUOTE_END-->
 
 ---
