@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"We Have Always Found The Irish A Bit Odd. They Refuse To Be English." — Winston Churchill**
+> **"Everything in the universe is within you. Ask all from yourself." — Rumi**
 <!--QUOTE_END-->
 
 ---
