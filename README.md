@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"When knowledge is limited - it leads to folly... When knowledge exceeds a certain limit, it leads to exploitation." — Abu Bakr (R.A)**
+> **"We Have Always Found The Irish A Bit Odd. They Refuse To Be English." — Winston Churchill**
 <!--QUOTE_END-->
 
 ---
