@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"That'S The Real Trouble With The World, Too Many People Grow Up" — Walt Disney**
+> **"When knowledge is limited - it leads to folly... When knowledge exceeds a certain limit, it leads to exploitation." — Abu Bakr (R.A)**
 <!--QUOTE_END-->
 
 ---
