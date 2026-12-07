@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"I went inside my heart to see how it was. Something there makes me hear the whole world weeping." — Rumi**
+> **"Innovation Distinguishes Between A Leader And A Follower." — Steve Jobs**
 <!--QUOTE_END-->
 
 ---
