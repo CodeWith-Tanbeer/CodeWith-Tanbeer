@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Everything in the universe is within you. Ask all from yourself." — Rumi**
+> **"I went inside my heart to see how it was. Something there makes me hear the whole world weeping." — Rumi**
 <!--QUOTE_END-->
 
 ---
