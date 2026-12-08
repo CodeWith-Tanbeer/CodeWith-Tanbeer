@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Innovation Distinguishes Between A Leader And A Follower." — Steve Jobs**
+> **"Open your Eyes, for this World is only a Dream." — Rumi**
 <!--QUOTE_END-->
 
 ---
