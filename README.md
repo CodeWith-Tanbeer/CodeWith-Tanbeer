@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Open your Eyes, for this World is only a Dream." — Rumi**
+> **"No One Has Ever Become Poor By Giving." — Anne Frank**
 <!--QUOTE_END-->
 
 ---
