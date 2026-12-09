@@ -6,13 +6,9 @@
 
 </div>
 
----
-
 ### 💫 About Me
 
 Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in scalable full-stack web applications. Focused on writing clean, maintainable, and efficient code while continuously adapting to modern technologies in both collaborative and independent environments.
-
----
 
 ### 🌐 Connect With Me
 
@@ -36,15 +32,11 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 
 </div>
 
----
-
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
 > **"Riches without faith are the greatest poverty." — Ali ibn Abi Talib (R.A)**
 <!--QUOTE_END-->
-
----
 
 <div align="center">
 
