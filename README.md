@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Riches without faith are the greatest poverty." — Ali ibn Abi Talib (R.A)**
+> **"Don’T Let The Noise Of Others’ Opinions Drown Out Your Own Inner Voice." — Steve Jobs**
 <!--QUOTE_END-->
 
 <div align="center">
