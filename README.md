@@ -46,6 +46,4 @@ If you like my work, don't forget to ⭐ my repositories.
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=CodeWith-Tanbeer&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-</div>
+<img src="https://komarev.com/ghpvc/?username=CodeWith-Tanbeer&label=Profile
