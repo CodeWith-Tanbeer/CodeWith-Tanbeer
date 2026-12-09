@@ -15,16 +15,16 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 
 <p align="left">
   <a href="https://github.com/CodeWith-Tanbeer" target="_blank">
-    <img src="https://githubusercontent.com" alt="GitHub" height="35" width="45" />
+    <img src="https://shields.io" alt="GitHub" height="28" />
   </a>
   <a href="https://linkedin.com" target="_blank">
-    <img src="https://githubusercontent.com" alt="LinkedIn" height="35" width="45" />
+    <img src="https://shields.io" alt="LinkedIn" height="28" />
   </a>
   <a href="REPLACE_PORTFOLIO_URL" target="_blank">
-    <img src="https://icons8.com" alt="Portfolio" height="35" width="35" />
+    <img src="https://shields.io" alt="Portfolio" height="28" />
   </a>
   <a href="mailto:Tanbeerahmed07@gmail.com">
-    <img src="https://icons8.com" alt="Email" height="35" width="35" />
+    <img src="https://shields.io" alt="Email" height="28" />
   </a>
 </p>
 
@@ -44,6 +44,6 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 
 If you like my work, don't forget to ⭐ my repositories.
 
-<img src="https://komarev.com"/>
+<img src="https://komarev.com" alt="Profile Views" />
 
 </div>
