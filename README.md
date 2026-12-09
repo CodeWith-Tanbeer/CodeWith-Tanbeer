@@ -37,7 +37,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"No One Has Ever Become Poor By Giving." — Anne Frank**
+> **"Riches without faith are the greatest poverty." — Ali ibn Abi Talib (R.A)**
 <!--QUOTE_END-->
 
 ---
