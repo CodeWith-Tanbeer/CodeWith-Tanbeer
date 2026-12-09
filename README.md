@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Tanbeer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineer;Programmer" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=500&lines=Software+Engineer;Programmer" />
 
 </div>
 
@@ -16,20 +16,25 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 
 ### 🌐 Connect With Me
 
-<p align="left">
+<div align="center">
+
 <a href="https://github.com/CodeWith-Tanbeer">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+&nbsp;
 <a href="https://www.linkedin.com/in/tanbeer-tech">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+&nbsp;
 <a href="REPLACE_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
+&nbsp;
 <a href="mailto:Tanbeerahmed07@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-</p>
+
+</div>
 
 ---
 
@@ -45,8 +50,9 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 
 ### ⭐ Thanks for visiting my profile!
 
-If you like my work,
-don't forget to ⭐ my repositories.
+If you like my work, don't forget to ⭐ my repositories.
+
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=CodeWith-Tanbeer&label=Profile%20Views&color=0e75b6&style=flat"/>
 
