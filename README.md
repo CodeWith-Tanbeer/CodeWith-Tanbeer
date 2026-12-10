@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Don’T Let The Noise Of Others’ Opinions Drown Out Your Own Inner Voice." — Steve Jobs**
+> **"It Does Not Matter How Slowly You Go As Long As You Do Not Stop." — Confucius**
 <!--QUOTE_END-->
 
 <div align="center">
