@@ -38,6 +38,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 > **"It Does Not Matter How Slowly You Go As Long As You Do Not Stop." — Confucius**
 <!--QUOTE_END-->
 
+
 <div align="center">
 
 ### ⭐ Thanks for visiting my profile!
@@ -46,4 +47,6 @@ If you like my work, don't forget to ⭐ my repositories.
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=CodeWith-Tanbeer&label=Profile
+<img src="https://komarev.com/ghpvc/?username=CodeWith-Tanbeer&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+
+</div>
