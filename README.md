@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"It Does Not Matter How Slowly You Go As Long As You Do Not Stop." — Confucius**
+> **"Stay in college, get the knowledge. And stay there until you're through. If they can make penicillin out of moldy bread, they can sure make something out of you. Advice to a young person to continue his education." — Muhammad Ali**
 <!--QUOTE_END-->
 
 
