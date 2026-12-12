@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Stay in college, get the knowledge. And stay there until you're through. If they can make penicillin out of moldy bread, they can sure make something out of you. Advice to a young person to continue his education." — Muhammad Ali**
+> **"In Modern War... You Will Die Like A Dog For No Good Reason." — Ernest Hemingway**
 <!--QUOTE_END-->
 
 
