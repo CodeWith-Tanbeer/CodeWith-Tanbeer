@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"In Modern War... You Will Die Like A Dog For No Good Reason." — Ernest Hemingway**
+> **"I want to sing like the birds sing, not worrying about who hears or what they think." — Rumi**
 <!--QUOTE_END-->
 
 
