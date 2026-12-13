@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"I want to sing like the birds sing, not worrying about who hears or what they think." — Rumi**
+> **"The greatest truth is honesty, and the greatest falsehood is dishonesty." — Abu Bakr (R.A)**
 <!--QUOTE_END-->
 
 
