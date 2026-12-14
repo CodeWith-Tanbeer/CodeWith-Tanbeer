@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"You Cannot Perform In A Manner Inconsistent With The Way You See Yourself." — Zig Ziglar**
+> **"Dreams are not those which comes while we are sleeping, but dreams are those when u don't sleep before fulfilling them." — Abdul Kalam**
 <!--QUOTE_END-->
 
 
