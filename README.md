@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"The greatest truth is honesty, and the greatest falsehood is dishonesty." — Abu Bakr (R.A)**
+> **"You Cannot Perform In A Manner Inconsistent With The Way You See Yourself." — Zig Ziglar**
 <!--QUOTE_END-->
 
 
