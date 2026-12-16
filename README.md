@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Anger Is Never Without A Reason, But Seldom With A Good One." — Benjamin Franklin**
+> **"Burdens are the foundations of ease and bitter things the forerunners of pleasure." — Rumi**
 <!--QUOTE_END-->
 
 
