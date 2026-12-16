@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Many a spoken word is more piercing than an attack." — Ali ibn Abi Talib (R.A)**
+> **"Anger Is Never Without A Reason, But Seldom With A Good One." — Benjamin Franklin**
 <!--QUOTE_END-->
 
 
