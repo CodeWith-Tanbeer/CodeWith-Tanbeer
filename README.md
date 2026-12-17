@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"As To The Mental Essence, We Find It In Infants Devoid Of Every Mental Form." — Avicenna**
+> **"Avoidance of sin is lighter than the pain of remorse." — Umar ibn Al-Khattāb (R.A)**
 <!--QUOTE_END-->
 
 
