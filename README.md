@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Burdens are the foundations of ease and bitter things the forerunners of pleasure." — Rumi**
+> **"Learning Never Exhausts The Mind." — Leonardo Da Vinci**
 <!--QUOTE_END-->
 
 
