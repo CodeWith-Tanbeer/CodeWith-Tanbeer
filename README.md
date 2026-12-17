@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Learning Never Exhausts The Mind." — Leonardo Da Vinci**
+> **"As To The Mental Essence, We Find It In Infants Devoid Of Every Mental Form." — Avicenna**
 <!--QUOTE_END-->
 
 
