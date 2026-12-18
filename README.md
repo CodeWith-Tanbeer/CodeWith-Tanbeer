@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Stop acting so small. You are the universe in ecstatic motion." — Rumi**
+> **"Don't you know yet? It is your Light that lights the worlds." — Rumi**
 <!--QUOTE_END-->
 
 
