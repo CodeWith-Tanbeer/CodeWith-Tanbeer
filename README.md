@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Avoidance of sin is lighter than the pain of remorse." — Umar ibn Al-Khattāb (R.A)**
+> **"What counts in the ring is what you can do after you're exhausted. The same is true of life." — Muhammad Ali**
 <!--QUOTE_END-->
 
 
