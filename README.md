@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Don't you know yet? It is your Light that lights the worlds." — Rumi**
+> **"Knowledge is of two kinds: that which is absorbed and that which is heard. And that which is heard does not profit if it is not absorbed." — Ali ibn Abi Talib (R.A)**
 <!--QUOTE_END-->
 
 
