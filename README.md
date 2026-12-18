@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"What counts in the ring is what you can do after you're exhausted. The same is true of life." — Muhammad Ali**
+> **"Stop acting so small. You are the universe in ecstatic motion." — Rumi**
 <!--QUOTE_END-->
 
 
