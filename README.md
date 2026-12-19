@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"I'm the most recognized and loved man that ever lived cuz there weren't no satellites when Jesus and Moses were around, so people far away in the villages didn't know about them." — Muhammad Ali**
+> **"Never Do Anything Against Conscience Even If The State Demands It." — Albert Einstein**
 <!--QUOTE_END-->
 
 
