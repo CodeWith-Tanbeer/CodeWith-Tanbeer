@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Never Do Anything Against Conscience Even If The State Demands It." — Albert Einstein**
+> **"A Man Wrapped Up In Himself Makes A Very Small Bundle." — Benjamin Franklin**
 <!--QUOTE_END-->
 
 
