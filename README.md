@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"When you advise any person you should be guided by the fear of God." — Abu Bakr (R.A)**
+> **"I'm the most recognized and loved man that ever lived cuz there weren't no satellites when Jesus and Moses were around, so people far away in the villages didn't know about them." — Muhammad Ali**
 <!--QUOTE_END-->
 
 
