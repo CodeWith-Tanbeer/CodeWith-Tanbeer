@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"The only limitations one has, are the ones they place on themselves." — Muhammad Ali**
+> **"Just As Courage Imperils Life, Fear Protects It." — Leonardo Da Vinci**
 <!--QUOTE_END-->
 
 
