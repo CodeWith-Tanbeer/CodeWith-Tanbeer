@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Just As Courage Imperils Life, Fear Protects It." — Leonardo Da Vinci**
+> **"Forgive people so that Allah may forgive you." — Umar ibn Al-Khattāb (R.A)**
 <!--QUOTE_END-->
 
 
