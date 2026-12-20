@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"A Man Wrapped Up In Himself Makes A Very Small Bundle." — Benjamin Franklin**
+> **"I have learned to live my life one step, one breath, and one moment at a time, but it was a long road. I set out on a journey of love, seeking truth, peace and understanding. I am still learning." — Muhammad Ali**
 <!--QUOTE_END-->
 
 
