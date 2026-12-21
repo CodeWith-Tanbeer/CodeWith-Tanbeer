@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Forgive people so that Allah may forgive you." — Umar ibn Al-Khattāb (R.A)**
+> **"A teacher should have a creative mind." — Abdul Kalam**
 <!--QUOTE_END-->
 
 
