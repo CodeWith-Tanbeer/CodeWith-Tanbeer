@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Be Faithful In Small Things Because It Is In Them That Your Strength Lies." — Mother Teresa**
+> **"Don't sit and wait. Get out there, feel life. Touch the sun, and immerse in the sea." — Rumi**
 <!--QUOTE_END-->
 
 
