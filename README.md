@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"A teacher should have a creative mind." — Abdul Kalam**
+> **"Be Faithful In Small Things Because It Is In Them That Your Strength Lies." — Mother Teresa**
 <!--QUOTE_END-->
 
 
