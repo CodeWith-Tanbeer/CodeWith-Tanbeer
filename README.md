@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Like your body your mind also gets tired so refresh it by wise sayings." — Ali ibn Abi Talib (R.A)**
+> **"Imagination Is More Important Than Knowledge. Knowledge Is Limited. Imagination Encircles The World." — Albert Einstein**
 <!--QUOTE_END-->
 
 
