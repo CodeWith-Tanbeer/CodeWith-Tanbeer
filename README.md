@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Imagination Is More Important Than Knowledge. Knowledge Is Limited. Imagination Encircles The World." — Albert Einstein**
+> **"I have never regretted my silence. As for my speech, I have regretted it over and over again." — Umar ibn Al-Khattāb (R.A)**
 <!--QUOTE_END-->
 
 
