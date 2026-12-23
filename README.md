@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Death is the easiest of all things after it, and the hardest of all things before it." — Abu Bakr (R.A)**
+> **"Adversity Makes Men, And Prosperity Makes Monsters." — Victor Hugo**
 <!--QUOTE_END-->
 
 
