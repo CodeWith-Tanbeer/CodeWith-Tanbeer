@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"I have never regretted my silence. As for my speech, I have regretted it over and over again." — Umar ibn Al-Khattāb (R.A)**
+> **"Allah will help him who moves in the way of Allah." — Abu Bakr (R.A)**
 <!--QUOTE_END-->
 
 
