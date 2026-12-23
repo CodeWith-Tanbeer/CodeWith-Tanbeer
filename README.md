@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Allah will help him who moves in the way of Allah." — Abu Bakr (R.A)**
+> **"Death is the easiest of all things after it, and the hardest of all things before it." — Abu Bakr (R.A)**
 <!--QUOTE_END-->
 
 
