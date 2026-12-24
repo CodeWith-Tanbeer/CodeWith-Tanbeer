@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Adversity Makes Men, And Prosperity Makes Monsters." — Victor Hugo**
+> **"In a competition of love we'll all share in the victory, no matter who comes first." — Muhammad Ali**
 <!--QUOTE_END-->
 
 
