@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"In a competition of love we'll all share in the victory, no matter who comes first." — Muhammad Ali**
+> **"The People Themselves, And Not Their Servants, Can Safely Reverse Their Own Deliberate Decisions." — Abraham Lincoln**
 <!--QUOTE_END-->
 
 
