@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"The People Themselves, And Not Their Servants, Can Safely Reverse Their Own Deliberate Decisions." — Abraham Lincoln**
+> **"When I Started Counting My Blessings, My Whole Life Turned Around." — Willie Nelson**
 <!--QUOTE_END-->
 
 
