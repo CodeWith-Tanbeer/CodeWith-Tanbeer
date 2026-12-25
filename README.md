@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"You see, God helps only people who work hard. That principle is very clear." — Abdul Kalam**
+> **"People Do Not Lack Strength; They Lack Will." — Victor Hugo**
 <!--QUOTE_END-->
 
 
