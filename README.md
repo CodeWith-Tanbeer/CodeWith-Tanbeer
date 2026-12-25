@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"When I Started Counting My Blessings, My Whole Life Turned Around." — Willie Nelson**
+> **"Getting Over A Painful Experience Is Much Like Crossing Monkey Bars. You Have To Let Go At Some Point In Order To Move Forward." — C. S. Lewis**
 <!--QUOTE_END-->
 
 
