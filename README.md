@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"There is a King Who is aware of every Mask you put on." — Rumi**
+> **"Inside you there's an artist you don't know about." — Rumi**
 <!--QUOTE_END-->
 
 
