@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"People Do Not Lack Strength; They Lack Will." — Victor Hugo**
+> **"Your light is more magnificent than sunrise or sunset." — Rumi**
 <!--QUOTE_END-->
 
 
