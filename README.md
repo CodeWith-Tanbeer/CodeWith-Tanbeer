@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Your light is more magnificent than sunrise or sunset." — Rumi**
+> **"There is a King Who is aware of every Mask you put on." — Rumi**
 <!--QUOTE_END-->
 
 
