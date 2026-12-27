@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Men And Women Belong To Different Species And Communications Between Them Is Still In Its Infancy." — Bill Cosby**
+> **"Let'S Pray That The Human Race Never Escapes From Earth To Spread Its Iniquity Elsewhere." — C. S. Lewis**
 <!--QUOTE_END-->
 
 
