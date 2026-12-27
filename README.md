@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Let'S Pray That The Human Race Never Escapes From Earth To Spread Its Iniquity Elsewhere." — C. S. Lewis**
+> **"When Everything Seems To Be Going Against You, Remember That The Airplane Takes Off Against The Wind, Not With It." — Henry Ford**
 <!--QUOTE_END-->
 
 
