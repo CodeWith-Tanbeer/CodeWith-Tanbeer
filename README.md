@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Inside you there's an artist you don't know about." — Rumi**
+> **"Men And Women Belong To Different Species And Communications Between Them Is Still In Its Infancy." — Bill Cosby**
 <!--QUOTE_END-->
 
 
