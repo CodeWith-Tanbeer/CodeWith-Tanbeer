@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"When Everything Seems To Be Going Against You, Remember That The Airplane Takes Off Against The Wind, Not With It." — Henry Ford**
+> **"He who keeps his own counsel keeps his affairs in his own hands." — Umar ibn Al-Khattāb (R.A)**
 <!--QUOTE_END-->
 
 
