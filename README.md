@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"He who keeps his own counsel keeps his affairs in his own hands." — Umar ibn Al-Khattāb (R.A)**
+> **"Life Loves To Be Taken By The Lapel And Told: "I'M With You Kid. Let'S Go."" — Maya Angelou**
 <!--QUOTE_END-->
 
 
