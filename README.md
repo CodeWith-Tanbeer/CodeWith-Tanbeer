@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Life Loves To Be Taken By The Lapel And Told: "I'M With You Kid. Let'S Go."" — Maya Angelou**
+> **"Travel brings power and love back into your life." — Rumi**
 <!--QUOTE_END-->
 
 
