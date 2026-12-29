@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"You Cannot Create Experience. You Must Undergo It." — Albert Camus**
+> **"To Love Is To Act." — Victor Hugo**
 <!--QUOTE_END-->
 
 
