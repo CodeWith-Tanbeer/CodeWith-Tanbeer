@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Travel brings power and love back into your life." — Rumi**
+> **"You Cannot Create Experience. You Must Undergo It." — Albert Camus**
 <!--QUOTE_END-->
 
 
