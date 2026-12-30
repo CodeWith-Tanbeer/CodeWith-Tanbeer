@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"The Price Of Greatness Is Responsibility." — Winston Churchill**
+> **"Success Is A Personal Standard, Reaching For The Highest That Is In Us, Becoming All That We Can Be." — Zig Ziglar**
 <!--QUOTE_END-->
 
 
