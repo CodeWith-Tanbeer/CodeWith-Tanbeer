@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"To Love Is To Act." — Victor Hugo**
+> **"All Of Our Dreams Can Come True." — Walt Disney**
 <!--QUOTE_END-->
 
 
