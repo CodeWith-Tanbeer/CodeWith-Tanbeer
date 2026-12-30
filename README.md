@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"All Of Our Dreams Can Come True." — Walt Disney**
+> **"The Price Of Greatness Is Responsibility." — Winston Churchill**
 <!--QUOTE_END-->
 
 
