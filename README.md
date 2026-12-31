@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Let Us Not Be Too Particular; It Is Better To Have Old Secondhand Diamonds Than None At All." — Mark Twain**
+> **"If Allah wants for a people ill, he gives them debates and takes away from them actions." — Umar ibn Al-Khattāb (R.A)**
 <!--QUOTE_END-->
 
 
