@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"He That Composes Himself Is Wiser Than He That Composes A Book." — Benjamin Franklin**
+> **"Let Us Not Be Too Particular; It Is Better To Have Old Secondhand Diamonds Than None At All." — Mark Twain**
 <!--QUOTE_END-->
 
 
