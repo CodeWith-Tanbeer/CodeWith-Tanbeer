@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Success Is A Personal Standard, Reaching For The Highest That Is In Us, Becoming All That We Can Be." — Zig Ziglar**
+> **"He That Composes Himself Is Wiser Than He That Composes A Book." — Benjamin Franklin**
 <!--QUOTE_END-->
 
 
