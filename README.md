@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Change Your Opinions, Keep To Your Principles; Change Your Leaves, Keep Intact Your Roots." — Victor Hugo**
+> **"The only lasting beauty is the beauty of the heart." — Rumi**
 <!--QUOTE_END-->
 
 
