@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Teaching is a very noble profession that shapes the character, caliber, and future of an individual. If the people remember me as a good teacher, that will be the biggest honour for me." — Abdul Kalam**
+> **"Change Your Opinions, Keep To Your Principles; Change Your Leaves, Keep Intact Your Roots." — Victor Hugo**
 <!--QUOTE_END-->
 
 
