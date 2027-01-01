@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"If Allah wants for a people ill, he gives them debates and takes away from them actions." — Umar ibn Al-Khattāb (R.A)**
+> **"Teaching is a very noble profession that shapes the character, caliber, and future of an individual. If the people remember me as a good teacher, that will be the biggest honour for me." — Abdul Kalam**
 <!--QUOTE_END-->
 
 
