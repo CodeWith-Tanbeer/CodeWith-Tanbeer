@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"The only lasting beauty is the beauty of the heart." — Rumi**
+> **"Derivatives Are Financial Weapons Of Mass Destruction." — Warren Buffett**
 <!--QUOTE_END-->
 
 
