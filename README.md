@@ -35,7 +35,7 @@ Passionate **Software Engineer** from **Bengaluru, Karnataka** specializing in s
 ### 💡 Daily Quote
 
 <!--QUOTE_START-->
-> **"Derivatives Are Financial Weapons Of Mass Destruction." — Warren Buffett**
+> **"My Mission In Life Is Not Merely To Survive, But To Thrive; And To Do So With Some Passion, Some Compassion, Some Humor, And Some Style" — Maya Angelou**
 <!--QUOTE_END-->
 
 
